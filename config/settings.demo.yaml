@@ -1,0 +1,35 @@
+paths:
+  video_output: "demo/assets/videos"
+  trends_cache: "demo/data/trends_cache.json"
+  video_index: "demo/data/video_index.json"
+  uploads_log: "demo/data/uploads_log.json"
+  logs_dir: "demo/logs"
+
+trends:
+  refresh_minutes: 5
+  max_tags: 10
+  google:
+    geo: "worldwide"
+    language: "en-US"
+    keyword_limit: 10
+  trends24:
+    regions:
+      - worldwide
+
+matching:
+  llm:
+    enabled: false
+    host: "http://localhost:11434"
+    model: "gpt-oss"
+    timeout: 30
+  max_video_reuse_per_day: 1
+
+schedule:
+  post_interval_minutes: 30
+  max_daily_posts: 2
+
+apis:
+  tiktok:
+    access_token: "demo-access-token"
+    client_key: "demo-key"
+    client_secret: "demo-secret"

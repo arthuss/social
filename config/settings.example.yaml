@@ -1,0 +1,39 @@
+# Copy to settings.yaml and fill in credentials.
+paths:
+  video_output: "/TTS/local_tts/output"
+  trends_cache: "data/trends_cache.json"
+  video_index: "data/video_index.json"
+  uploads_log: "data/uploads_log.json"
+  logs_dir: "logs"
+
+trends:
+  refresh_minutes: 15
+  max_tags: 50
+  google:
+    enabled: true
+    geo: "worldwide"
+    language: "en-US"
+    keyword_limit: 20
+  trends24:
+    enabled: true
+    top_n: 5
+    regions:
+      - worldwide
+
+matching:
+  llm:
+    enabled: true
+    host: "http://localhost:11434"
+    model: "gpt-oss"
+  max_video_reuse_per_day: 3
+
+schedule:
+  post_interval_minutes: 30
+  max_daily_posts: 48
+
+apis:
+  tiktok:
+    enabled: true
+    access_token: ""
+    client_key: ""
+    client_secret: ""

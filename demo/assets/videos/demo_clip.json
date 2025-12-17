@@ -1,0 +1,13 @@
+{
+  "id": "demo_clip",
+  "video_path": "demo/assets/videos/demo_clip.mp4",
+  "title": "Automation Blueprint in 30 Seconds",
+  "description": "Kurz erklärt wie wir 50 Videos pro Tag planen.",
+  "tags": ["automation", "content", "workflow"],
+  "topics": ["ki", "side hustle", "tiktok growth"],
+  "style": ["tutorial", "vertical"],
+  "language": "de",
+  "rarity": "rare",
+  "rating": 0.9,
+  "generated_at": "2025-11-19T09:00:00Z"
+}

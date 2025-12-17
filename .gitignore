@@ -1,0 +1,41 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+.venv/
+
+# Local environment files
+.env
+.env.*
+
+# Packaging / build artifacts
+*.egg-info/
+build/
+dist/
+
+# Test / coverage artifacts
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# Logs
+logs/
+demo/logs/
+*.log
+
+# Local runtime data (generated caches, indexes, upload history)
+data/*
+!data/.gitkeep
+demo/data/
+
+# Editor / OS metadata
+.vscode/
+*:Zone.Identifier
+.DS_Store
+Thumbs.db
