@@ -33,6 +33,7 @@ demo/logs/
 data/*
 !data/.gitkeep
 demo/data/
+src/worker/social_state.db
 
 # Editor / OS metadata
 .vscode/

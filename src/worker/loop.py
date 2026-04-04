@@ -94,9 +94,7 @@ class WorkerLoop:
             persist_log(self.log, self.settings)
             return True
 
-import subprocess
-
-# ...existing code...
+        import subprocess
 
         # Copy to upload target instead of TikTok API
         target_dir = self.settings.paths.upload_target
